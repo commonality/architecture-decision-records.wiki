@@ -6,18 +6,18 @@
 ## Table of contents
 
 - [1. Languages and Frameworks](#1-languages-and-frameworks)
-  - [1.1. Labels ![svg/xml][icon-media]](#11-labels)
-  - [1.2. Link references ![Markdown][icon-md]](#12-link-references-markdownicon-md)
+  - [1.1. Labels](#11-labels) ![svg/xml][icon-media]
+  - [1.2. Link references](#12-link-references-markdownicon-md) ![Markdown][icon-md]
 - [2. Platforms](#2-platforms)
-  - [2.1. Labels ![svg/xml][icon-media]](#21-labels)
-  - [2.2. Link references ![Markdown][icon-md]](#22-link-references-markdownicon-md)
+  - [2.1. Labels](#21-labels) ![svg/xml][icon-media]
+  - [2.2. Link references](#22-link-references-markdownicon-md) ![Markdown][icon-md]
 - [3. Techniques](#3-techniques)
-  - [3.1. Labels ![svg/xml][icon-media]](#31-labels)
-  - [3.2. Link references ![Markdown][icon-md]](#32-link-references-markdownicon-md)
+  - [3.1. Labels](#31-labels) ![svg/xml][icon-media]
+  - [3.2. Link references](#32-link-references-markdownicon-md) ![Markdown][icon-md]
 - [4. Tools](#4-tools)
-  - [4.1. Labels ![svg/xml][icon-media]](#41-labels)
-  - [4.2. Link references ![Markdown][icon-md]](#42-link-references-markdownicon-md)
-- [5. All link references ![Markdown][icon-md]](#5-all-link-references)
+  - [4.1. Labels](#41-labels) ![svg/xml][icon-media]
+  - [4.2. Link references](#42-link-references-markdownicon-md) ![Markdown][icon-md]
+- [5. All link references](#5-all-link-references) ![Markdown][icon-md]
 
 ## 1. Languages and Frameworks
 
