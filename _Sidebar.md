@@ -2,9 +2,9 @@
 
 ---
 
-### Cheat-sheets
+### UX Cheat-sheets
 
-> Icons and images.
+> <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg" height="26" width="26" align="left"> Icons, images, gists, code snippets, .dotfiles, and techniques to streamline ADR workflow _and_ improve user experience.
 
 - [ADR status labels](ADR-status-labels)
 - [Octicons CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")
@@ -12,3 +12,4 @@
 
 [icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
 [icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
+[icon-octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
