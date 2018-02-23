@@ -6,7 +6,7 @@
 
 > Icons and images.
 
-- [ADR status labels]: ADR-status-labels
+- [ADR status labels](ADR-status-labels)
 - [Octicons CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")
 - [TechRadar labels](TechRadar-labels)
 
