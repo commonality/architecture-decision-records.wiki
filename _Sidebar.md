@@ -1,4 +1,4 @@
-**[![Home][icon-octicon-home] Home](Home)**
+<strong><a href="Home" title="commonality/architecture-decision-records Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="top"> Home</a></strong>
 
 ---
 
