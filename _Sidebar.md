@@ -1,6 +1,6 @@
 <h2><a href="Home" title="commonality/architecture-decision-records Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="bottom"> Wiki Home</a></h2>
 
-## UX Cheat-sheets
+### UX Cheat-sheets
 
 > <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg" height="16" width="16" align="bottom"> Icons, images, gists, code snippets, etc.
 
