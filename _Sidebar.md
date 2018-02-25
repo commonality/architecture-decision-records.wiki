@@ -5,7 +5,9 @@
 > <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg" height="20" width="20" align="left"> Icons, images, gists, code snippets, .dotfiles, and techniques to streamline ADR workflow _and_ improve user experience.
 
 1. [ADR status labels](ADR-status-labels)
-1. Octicons:&nbsp;&nbsp; [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; ┊ [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
+1. Octicons:<br>
+   - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
+   - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
 1. [TechRadar labels](TechRadar-labels)
 
 ---
