@@ -10,7 +10,14 @@
 >
 > Mozilla Science. (2018). Mozilla Science. Retrieved 1 March 2018, from <https://science.mozilla.org/resources>
 
-Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link-external]][mozilla-science-lab-resources-url] for details.
+Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link-external]][mozilla-science-lab-resources-url] for structured exercises to help you create build docs and tools that support:
+
+- Coding
+- Collaboration
+- Community Building
+- Open Communications
+- Open Data
+- Project Planning
 
 
 ## GitHub Issue and Pull Request automation
