@@ -18,10 +18,15 @@
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
 - [TechRadar labels](TechRadar-labels)
 
+## Issue and Pull Request automation
+
+[Automated issue and pull request generation ![External link][icon-octicon-link-external]][supported-query-parameters-url].
+
 [icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
 [icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
 [icon-octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
 [icon-octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
+[supported-query-parameters-url]: https://help.github.com/articles/about-automation-for-issues-and-pull-requests-with-query-parameters/#supported-query-parameters
 
 <!--
 [⇢ ]()
