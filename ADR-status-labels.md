@@ -14,6 +14,12 @@
 |:-------------:|:----------------------:|:---------------:|
 | ![ADR Status: Proposed][label-adr-proposed-img] | [Evolutionary Architecture ![External link][icon-octicon-link-external]][tw-tech-radar-evolutionary-architecture]<hr>[Architecture Decision Records ![External link][icon-octicon-link-external]][tw-tech-radar-adrs] | [![TechRadar: Techniques][label-techniques-img]][tw-tech-radar-techniques-url]<hr>![Adopt][label-tech-radar-techniques-adopt-img] |
 
+```markdown
+| ADR Status    | Capability - Category  | TechRadar: Ring  |
+|:-------------:|:----------------------:|:----------------:|
+| ![ADR Status: Proposed][label-adr-proposed-img] | [Evolutionary Architecture ![External link][icon-octicon-link-external]][tw-tech-radar-evolutionary-architecture]<hr>[Architecture Decision Records ![External link][icon-octicon-link-external]][tw-tech-radar-adrs] | [![TechRadar: Techniques][label-techniques-img]][tw-tech-radar-techniques-url]<hr>![Adopt][label-tech-radar-techniques-adopt-img] |
+```
+
 ### 1.1. Proposed
 
 ![ADR Status: Proposed][label-adr-proposed-img]
@@ -49,11 +55,11 @@
 ```markdown
 <!-- ADR Status labels (svg) -->
 
-[label-adr-proposed-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Proposed&font_size=20
-[label-adr-accepted-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Accepted&font_size=20
-[label-adr-rejected-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Rejected&font_size=20
-[label-adr-deprecated-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Deprecated&font_size=20
-[label-adr-superseded-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Superseded&font_size=20
+[label-adr-proposed-img]: https://fakeimg.pl/160x40/0052cc/FFF/?text=Proposed&font_size=26
+[label-adr-accepted-img]: https://fakeimg.pl/160x40/0e8a16/FFF/?text=Accepted&font_size=26
+[label-adr-rejected-img]: https://fakeimg.pl/160x40/666/FFF/?text=Rejected&font_size=26
+[label-adr-deprecated-img]: https://fakeimg.pl/160x40/b60205/FFF/?text=Deprecated&font_size=26
+[label-adr-superseded-img]: https://fakeimg.pl/160x40/e99695/000/?text=Superseded&font_size=26
 ```
 
 <!-- ADR Status Images -->
@@ -116,4 +122,3 @@
 [tw-tech-radar-faq-url]: https://www.thoughtworks.com/radar/a-z
 [tw-tech-radar-techniques-url]: https://www.thoughtworks.com/radar/techniques
 [tw-tech-radar-tools-url]: https://www.thoughtworks.com/radar/tools
-
