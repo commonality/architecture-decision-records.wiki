@@ -1,10 +1,10 @@
 ## Table of contents
 
-<!-- toc -->
-
 <!-- TOC -->
 
 - [Table of contents](#table-of-contents)
+- [InnerSource resources](#innersource-resources)
+- [GitHub Issue and Pull Request automation](#github-issue-and-pull-request-automation)
 - [1. Cheat-sheets](#1-cheat-sheets)
   - [1.1. Automation cheat-sheets](#11-automation-cheat-sheets)
   - [1.2. UX cheat-sheets](#12-ux-cheat-sheets)
@@ -18,9 +18,25 @@
 
 <!-- /TOC -->
 
-<!-- tocstop -->
+## InnerSource resources
 
-<!-- tocend -->
+> Find learning materials and resources to support your open science practice and grow your community, from handbooks to how-to guides. Filter by topic to browse the library.
+>
+> Mozilla Science. (2018). Mozilla Science. Retrieved 1 March 2018, from <https://science.mozilla.org/resources>
+
+Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link-external]][mozilla-science-lab-resources-url] for structured exercises to help you create build docs and tools that support:
+
+- Coding
+- Collaboration
+- Community Building
+- Open Communications
+- Open Data
+- Project Planning
+
+
+## GitHub Issue and Pull Request automation
+
+[Automated issue and pull request generation ![External link][icon-octicon-link-external]][supported-query-parameters-url].
 
 ## 1. Cheat-sheets
 
@@ -304,3 +320,4 @@ data while in-use (endpoint actions), in-motion (network traffic), and at-rest
 [icon-octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
 [icon-octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
 [icon-octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
+[supported-query-parameters-url]: https://help.github.com/articles/about-automation-for-issues-and-pull-requests-with-query-parameters/#supported-query-parameters

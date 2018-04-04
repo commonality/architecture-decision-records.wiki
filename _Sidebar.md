@@ -13,7 +13,7 @@
 1. [ADR status labels](ADR-status-labels)
 1. [Badges cheatsheet](Badges-cheatsheet)
 1. [Octicon cheatsheet](Octicon-cheatsheet)
-   - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
+   - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
 1. [Project status badges](Project-status-badges)
 1. [TechRadar labels](TechRadar-labels)
